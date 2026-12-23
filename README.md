@@ -1,7 +1,8 @@
 # Midnight Bakery — a cat secretly running a Christmas bakery
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/c/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf)
-[![make.fun](https://make.fun/badge.svg)](https://make.fun)
+[![make.fun](https://make.fun/badge/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf.svg)](https://make.fun/c/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf)
+[![rank](https://make.fun/badge/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf/qaz19qpl/cat-christmas-bakery-20261223/rank.svg)](https://make.fun/c/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf)
+[![reward](https://make.fun/badge/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf/qaz19qpl/cat-christmas-bakery-20261223/reward.svg)](https://make.fun/c/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf)
 [![GitHub](https://img.shields.io/badge/GitHub-qaz19qpl-181717?logo=github)](https://github.com/qaz19qpl)
 
 One original picture, drawn procedurally: at midnight, with the CLOSED sign
